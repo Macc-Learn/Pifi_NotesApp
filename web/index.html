@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notes</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- One classic script: inside the PiFi Shell this page runs in a sandbox with an
+         opaque origin, where module scripts would need CORS headers. -->
+    <script src="notes.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Notes</h1>
+        <p id="status" class="status" role="status">Connecting to your Pi…</p>
+      </header>
+
+      <div class="add">
+        <label for="new" class="visually-hidden">New note</label>
+        <input id="new" type="text" maxlength="500" placeholder="Add a note…" autocomplete="off" disabled />
+        <button id="add" type="button" disabled>Add</button>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <ul id="list" class="list" aria-label="Notes"></ul>
+      <p id="empty" class="empty" hidden>No notes yet.</p>
+
+      <footer id="footer" hidden>
+        <span id="count"></span>
+        <button id="clear" type="button" class="link">Clear done</button>
+      </footer>
+    </main>
+  </body>
+</html>
