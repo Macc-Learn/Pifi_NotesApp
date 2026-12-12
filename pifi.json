@@ -3,10 +3,17 @@
   "version": "0.1.0",
   "displayName": "Notes",
   "description": "A shared to-do list stored on your Pi",
+  "icon": "icon.svg",
   "command": "node",
-  "args": ["server/index.js"],
+  "args": [
+    "server/index.js"
+  ],
   "memoryMB": 40,
   "autostart": false,
-  "restart": { "policy": "on-crash", "maxRestarts": 3, "windowSec": 60 },
+  "restart": {
+    "policy": "on-crash",
+    "maxRestarts": 3,
+    "windowSec": 60
+  },
   "frontend": "https://macc-learn.github.io/Pifi_NotesApp/"
 }

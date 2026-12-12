@@ -4,7 +4,8 @@ A small **PiFi app**: a shared to-do list stored on your Raspberry Pi. Open it
 from the PiFi Shell on your phone; every paired phone sees the same list and
 changes show up on all of them right away.
 
-It is a normal third-party PiFi app, built only on PiFi's public pieces:
+It is a normal third-party PiFi app, built only on PiFi's public pieces
+(its tile icon is `icon.svg`, named in `pifi.json`; the Pi sends it to phones itself):
 
 - **Backend** (`server/`): a Node.js process that PiFi Runtime starts and
   supervises. It uses [`@pifi/sdk`](https://github.com/Macc-Learn/PiFi_Runtime)
@@ -34,8 +35,10 @@ to `${PIFI_DATA_DIR}/notes.json` (mode 0600).
 
 ## Install on your Pi
 
-Needs **PiFi Runtime with app data folders** (`PIFI_DATA_DIR`, added with the
-libraries release `libs-v0.3.0`). Update the Runtime on the Pi first if it is older.
+Needs a **PiFi Runtime with app data folders** (`PIFI_DATA_DIR`) **and app icons**
+(the `icon` manifest field). Both are on the PiFi_Runtime branch
+`claude/inspiring-johnson-l49r4q`; an older Runtime refuses this `pifi.json`
+("unknown key icon"). Update the Runtime on the Pi first.
 
 ```bash
 cd /var/lib/pifi/registered-apps
