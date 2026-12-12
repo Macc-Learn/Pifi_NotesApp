@@ -1,4 +1,4 @@
-// PiFi-Notes backend. PiFi starts this process and passes PIFI_URL, PIFI_APP_NAME,
+// Notes app backend. PiFi starts this process and passes PIFI_URL, PIFI_APP_NAME,
 // PIFI_APP_TOKEN and PIFI_DATA_DIR; @pifi/sdk handles the connection.
 //
 // Requests from the page arrive as { op, payload }:

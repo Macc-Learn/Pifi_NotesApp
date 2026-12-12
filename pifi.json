@@ -8,5 +8,5 @@
   "memoryMB": 40,
   "autostart": false,
   "restart": { "policy": "on-crash", "maxRestarts": 3, "windowSec": 60 },
-  "frontend": "https://macc-learn.github.io/PiFi-Notes/"
+  "frontend": "https://macc-learn.github.io/Pifi_NotesApp/"
 }

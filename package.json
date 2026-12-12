@@ -1,11 +1,13 @@
 {
-  "name": "pifi-notes",
+  "name": "pifi-notesapp",
   "version": "0.1.0",
   "private": true,
   "description": "A PiFi app: a shared to-do list stored on your Raspberry Pi",
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node server/index.js",
     "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
@@ -18,5 +20,9 @@
     "@pifi/client": "https://github.com/Macc-Learn/PiFi_Runtime/releases/download/libs-v0.3.0/pifi-client-0.3.0.tgz",
     "vite": "8.3.8",
     "ws": "8.23.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Macc-Learn/Pifi_NotesApp.git"
   }
 }

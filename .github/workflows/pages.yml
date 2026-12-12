@@ -1,5 +1,5 @@
 # Tests the app, builds its web page and publishes it to GitHub Pages at
-# https://macc-learn.github.io/PiFi-Notes/ (the "frontend" URL in pifi.json).
+# https://macc-learn.github.io/Pifi_NotesApp/ (the "frontend" URL in pifi.json).
 # One-time setup: Settings -> Pages -> Source: "GitHub Actions".
 name: Test and publish the web page
 

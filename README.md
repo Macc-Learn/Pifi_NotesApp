@@ -1,4 +1,4 @@
-# PiFi-Notes
+# Pifi_NotesApp (Notes for PiFi)
 
 A small **PiFi app**: a shared to-do list stored on your Raspberry Pi. Open it
 from the PiFi Shell on your phone; every paired phone sees the same list and
@@ -39,7 +39,7 @@ libraries release `libs-v0.3.0`). Update the Runtime on the Pi first if it is ol
 
 ```bash
 cd /var/lib/pifi/registered-apps
-sudo -u pifi git clone https://github.com/Macc-Learn/PiFi-Notes notes   # the folder MUST be named "notes"
+sudo -u pifi git clone https://github.com/Macc-Learn/Pifi_NotesApp notes   # the folder MUST be named "notes"
 cd notes
 sudo -u pifi npm install --omit=dev        # installs only @pifi/sdk and what it needs
 ```
@@ -90,7 +90,7 @@ the tag in both URLs.
 
 `.github/workflows/pages.yml` runs the tests, builds the page and publishes it
 on every push to `main`. One-time: **Settings → Pages → Source: GitHub Actions**.
-The page then lives at `https://macc-learn.github.io/PiFi-Notes/`, which is the
+The page then lives at `https://macc-learn.github.io/Pifi_NotesApp/`, which is the
 `frontend` in `pifi.json`.
 
 Note: every `*.github.io` page of an account shares one origin. That's fine
